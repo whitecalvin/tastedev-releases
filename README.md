@@ -4,6 +4,14 @@
 > (SSH, FTP, archiver, file manager, DWG viewer, mail server, ETL). Product pages and docs: https://tastedev.net/en .
 > Source code is not public; every package ships with a `.sig` and `SHA256SUMS.txt` (see *Verifying a download* below).
 > Report problems in [Issues](https://github.com/whitecalvin/tastedev-releases/issues) — English or Korean is fine.
+>
+> **中文** — GXSOFT（韩国）开发的 TASTEDEV 开发者工具的官方安装包和问题反馈仓库。产品介绍与文档：https://tastedev.net/zh 。
+> 源代码不公开；每个安装包都附带 `.sig` 和 `SHA256SUMS.txt`，可以校验（见下方「받은 파일 확인 (Verifying a download)」）。
+> 问题反馈请到 [Issues](https://github.com/whitecalvin/tastedev-releases/issues)，可用中文、英文或韩文。
+>
+> **TASTEREMOTE（可自建的远程桌面）**：服务端（信令、网页、TURN 中继）部署在自己的服务器上，控制端用浏览器免安装连接；画面、声音、输入和文件端到端加密，密码验证采用 SPAKE2，密码不会发送到服务器。
+> 标签 `remote-v<版本>` 中的服务器安装包为 `tastedev-remote-server-<版本>-linux-x86_64.deb`（另有 rpm、Windows、macOS），被控端为 `tastedev-remote-host-*`。
+> 中文部署教程：[服务器安装](https://tastedev.net/zh/docs/remote/server-install) · [产品介绍](https://tastedev.net/zh/products/remote)
 
 TASTEDEV 제품의 **공식 배포 파일과 사용자 문제 신고를 한곳에서 관리하는 저장소**입니다.
 
@@ -22,6 +30,7 @@ TASTEDEV 제품의 **공식 배포 파일과 사용자 문제 신고를 한곳�
 | TASTEZIP | 데스크톱 앱 | `zip-v<버전>` | [tastedev.net/products/zip](https://tastedev.net/products/zip) |
 | TASTEETL | 웹·백엔드 | `etl-v<버전>` | [tastedev.net/products/etl](https://tastedev.net/products/etl) |
 | TASTEMAIL | 웹·백엔드 | `mail-v<버전>` | [tastedev.net/products/mail](https://tastedev.net/products/mail) |
+| TASTEREMOTE | 원격 데스크톱(서버 · 호스트 · 뷰어) | `remote-v<버전>` | [tastedev.net/products/remote](https://tastedev.net/products/remote) |
 
 ## 측정 자료 (Benchmarks)
 
