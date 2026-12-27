@@ -34,6 +34,7 @@ TASTEDEV 제품의 **공식 배포 파일과 사용자 문제 신고를 한곳�
 
 ## 측정 자료 (Benchmarks)
 
+- [TASTEFTP · FileZilla · WinSCP · Cyberduck — SFTP 전송 시간(2026-12-27)](benchmarks/tasteftp-sftp-2026-12-27/README.md): 네 제품을 같은 PC · 같은 서버 · 같은 파일로 잰 자체 측정, 원본 기록과 스크립트 포함.
 - [TASTEFTP vs FileZilla — SFTP 전송 시간(2026-10-30)](benchmarks/tasteftp-sftp-2026-10-30/README.md): 같은 PC · 같은 서버 · 같은 파일 조건의 자체 측정, 원본 기록과 스크립트 포함.
 
 ## 다운로드 및 설치
